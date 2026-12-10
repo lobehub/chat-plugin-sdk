@@ -98,6 +98,7 @@
     "babel-plugin-antd-style": "^1.0.4",
     "clean-pkg-json": "^1",
     "commitlint": "^18",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "dumi": "^2",
     "dumi-theme-lobehub": "latest",
     "eslint": "^8",
